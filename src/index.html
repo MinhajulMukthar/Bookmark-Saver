@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark Saver</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body
+    class="bg-lime-300 flex items-center justify-center min-h-dvh font-mono"
+  >
+    <div class="container bg-white w-full max-w-lg p-5 rounded-md shadow-xl">
+      <h1 class="font-bold text-2xl text-center mb-5">Bookmark Saver</h1>
+
+      <div
+        class="input-container flex flex-col gap-1 justify-center items-center mb-5"
+      >
+        <input
+          class="border border-gray-500 p-3 rounded-md w-full mb-2"
+          type="text"
+          placeholder="Bookmark Name"
+          id="bookmark-name"
+        />
+        <input
+          class="border border-gray-500 p-3 rounded-md w-full"
+          type="url"
+          placeholder="Bookmark Url"
+          id="bookmark-url"
+        />
+      </div>
+      <button
+        class="w-full bg-lime-300 p-3 rounded-md shadow-lg font-bold text-xl transition-colors duration-200 hover:bg-lime-400 cursor-pointer hover:-translate-y-0.5 active:translate-y-0"
+        id="add-btn"
+      >
+        Add Bookmark
+      </button>
+
+      <ul
+        class="bookmark-container mt-5 bg-gray-200 p-3 rounded-md opacity-0"
+      ></ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
